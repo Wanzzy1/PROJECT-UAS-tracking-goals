@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Goals - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="logo">Tracking <span>Goals</span></div>
+        <a href="#" class="menu-item"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="#" class="menu-item"><i class="fas fa-briefcase"></i> Projects</a>
+        <a href="index.html" class="menu-item active"><i class="fas fa-bars"></i> My Goals</a>
+        <a href="#" class="menu-item"><i class="fas fa-calendar-alt"></i> Calendar</a>
+        <a href="#" class="menu-item"><i class="fas fa-clock"></i> Time Manage</a>
+        <a href="#" class="menu-item"><i class="fas fa-cog"></i> Settings</a>
+    </nav>
+
+    <main class="main-content">
+        <header>
+            <div class="header-title">
+                <h2>Goals Management</h2>
+                <p>Last Update: 20 February 2026</p>
+            </div>
+            <div class="user-profile">
+                <div class="user-info">
+                    <span class="user-name">Clara</span>
+                    <span class="user-role">Student</span>
+                </div>
+                <img src="https://ui-avatars.com/api/?name=Clara&background=random" alt="Profile" class="avatar">
+            </div>
+        </header>
+
+        <div class="controls-bar">
+            <div class="tabs">
+                <h3>My Goals &nbsp; &nbsp; 
+                    <a href="#" class="active">All</a>
+                    <a href="#">Completed</a>
+                    <a href="#">In progress</a>
+                    <a href="#">Not started</a>
+                </h3>
+            </div>
+            <div style="display: flex; gap: 15px;">
+                <div class="search-box">
+                    <input type="text" placeholder="Search Tasks">
+                </div>
+                <a href="add.html" class="btn btn-primary"><i class="fas fa-plus"></i> Add New Goals</a>
+            </div>
+        </div>
+
+        <table class="goals-table">
+            <thead>
+                <tr>
+                    <th><input type="checkbox"></th>
+                    <th>Task</th>
+                    <th>Assigned to</th>
+                    <th>State</th>
+                    <th>Priority</th>
+                    <th>Deadline</th>
+                    <th>Estimated</th>
+                    <th>Progress</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="checkbox"></td>
+                    <td>Homework</td>
+                    <td>
+                        <div style="display: flex; align-items: center; gap: 5px;">
+                            <span style="font-size:0.8rem;">Clara</span>
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </td>
+                    <td><span class="status-badge status-inprogress">InProgress</span></td>
+                    <td><i class="fas fa-flag" style="color: #EB5757;"></i></td>
+                    <td>10/02/2026</td>
+                    <td>2 hrs</td>
+                    <td>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 60%;"></div></div>
+                    </td>
+                    <td><a href="detail.html" style="color: #252733;"><i class="fas fa-ellipsis-h"></i></a></td>
+                </tr>
+                <tr>
+                    <td><input type="checkbox"></td>
+                    <td>Commision</td>
+                    <td>
+                         <div style="display: flex; align-items: center; gap: 5px;">
+                            <span style="font-size:0.8rem;">Clara</span>
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </td>
+                    <td><span class="status-badge status-notstarted">Not Started</span></td>
+                    <td><i class="fas fa-flag" style="color: #2D9CDB;"></i></td>
+                    <td>20/02/2026</td>
+                    <td>5 hrs</td>
+                    <td>
+                         <div class="progress-bar"><div class="progress-fill" style="width: 0%;"></div></div>
+                    </td>
+                    <td><a href="#" style="color: #252733;"><i class="fas fa-ellipsis-h"></i></a></td>
+                </tr>
+                 <tr>
+                    <td><input type="checkbox"></td>
+                    <td>Studied For Final Exam</td>
+                    <td>
+                         <div style="display: flex; align-items: center; gap: 5px;">
+                            <span style="font-size:0.8rem;">Clara</span>
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </td>
+                    <td><span class="status-badge status-completed">Completed</span></td>
+                    <td><i class="fas fa-flag" style="color: #EB5757;"></i></td>
+                    <td>20/01/2026</td>
+                    <td>3 hrs</td>
+                    <td>
+                         <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </td>
+                    <td><a href="#" style="color: #252733;"><i class="fas fa-ellipsis-h"></i></a></td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+</body>
+</html>

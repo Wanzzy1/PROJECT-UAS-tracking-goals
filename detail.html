@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grada Tim - Detail Goals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="logo">GRADA <span>TIM</span></div>
+        <a href="#" class="menu-item"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="#" class="menu-item"><i class="fas fa-briefcase"></i> Projects</a>
+        <a href="index.html" class="menu-item active"><i class="fas fa-bars"></i> My Goals</a>
+        <a href="#" class="menu-item"><i class="fas fa-calendar-alt"></i> Calendar</a>
+        <a href="#" class="menu-item"><i class="fas fa-clock"></i> Time Manage</a>
+        <a href="#" class="menu-item"><i class="fas fa-cog"></i> Settings</a>
+    </nav>
+
+    <main class="main-content">
+        <header>
+            <div class="header-title">
+                <h2>Goals Management</h2>
+                <p>Last Update: 20 February 2026</p>
+            </div>
+            <div class="user-profile">
+                <div class="user-info">
+                    <span class="user-name">Clara</span>
+                    <span class="user-role">Student</span>
+                </div>
+                <img src="https://ui-avatars.com/api/?name=Clara&background=random" alt="Profile" class="avatar">
+            </div>
+        </header>
+
+        <div style="margin-bottom: 20px;">
+            <a href="index.html" style="text-decoration: none; color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                <i class="fas fa-arrow-left"></i> My Goals
+            </a>
+        </div>
+
+        <div class="detail-container">
+            <div class="card">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h3 style="display: flex; align-items: center; gap: 10px;">
+                        Homework <span class="status-badge status-inprogress">InProgress</span>
+                    </h3>
+                    <span>Total: 15hrs</span>
+                </div>
+
+                <div class="subgoal-list">
+                    <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; color: var(--text-secondary); font-size: 0.8rem; border-bottom: 1px solid #dfe0eb; padding-bottom: 10px;">
+                        <span>Sub Goals</span>
+                        <span>Start Time</span>
+                        <span>End Time</span>
+                        <span>Total</span>
+                        <span>Status</span>
+                    </div>
+
+                    <div class="subgoal-item">
+                        <div style="display: flex; align-items: center; gap: 10px; width: 40%;">
+                            <input type="checkbox"> <span>Artificial Intelligence</span>
+                        </div>
+                        <span style="font-size: 0.8rem;">00 Feb - 00:00 am</span>
+                        <span style="font-size: 0.8rem;">00 Feb - 00:00</span>
+                        <span style="font-size: 0.8rem;">00.00 min</span>
+                        <span style="font-size: 0.8rem; color: var(--status-red);">Not Started <i class="fas fa-caret-down"></i></span>
+                    </div>
+
+                     <div class="subgoal-item">
+                        <div style="display: flex; align-items: center; gap: 10px; width: 40%;">
+                            <input type="checkbox"> <span>Interpersonal</span>
+                        </div>
+                        <span style="font-size: 0.8rem;">08 Feb - 10:15 am</span>
+                        <span style="font-size: 0.8rem;">08 Feb - 04:15 pm</span>
+                        <span style="font-size: 0.8rem;">6h</span>
+                        <span style="font-size: 0.8rem; color: #F2994A;">In progress <i class="fas fa-caret-down"></i></span>
+                    </div>
+
+                    <div class="subgoal-item">
+                        <div style="display: flex; align-items: center; gap: 10px; width: 40%;">
+                            <input type="checkbox" checked> <span>Analisis dan Pemodelan</span>
+                        </div>
+                        <span style="font-size: 0.8rem;">01 Feb - 10:15 am</span>
+                        <span style="font-size: 0.8rem;">01 Feb - 05:15 pm</span>
+                        <span style="font-size: 0.8rem;">7h</span>
+                        <span style="font-size: 0.8rem; color: var(--status-green);">Done <i class="fas fa-caret-down"></i></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card timer-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h4><i class="far fa-clock"></i> Goals Login</h4>
+                    <span style="font-size: 0.8rem;">08/02/2026</span>
+                </div>
+
+                <div class="form-row" style="gap: 10px;">
+                    <select><option>Homework</option></select>
+                    <select><option>Interpersonal</option></select>
+                </div>
+
+                <div class="timer-display">
+                    6<span>h</span> 0<span>m</span> 0<span>s</span>
+                    <p style="font-size: 0.8rem; margin-top: 5px;">Total time today</p>
+                </div>
+
+                <div class="action-buttons" style="margin-top: 10px;">
+                    <button class="btn btn-primary" style="justify-content: center;"><i class="fas fa-play"></i> Start Working</button>
+                    <a href="edit.html" class="btn btn-light" style="justify-content: center;"><i class="fas fa-pencil-alt"></i> Enter Manually</a>
+                </div>
+
+                <div style="margin-top: 20px; text-align: left;">
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 10px;">Last updated</p>
+                    <div style="display: flex; justify-content: space-between; padding: 10px 0; border-top: 1px solid #f0f0f0;">
+                        <span style="font-size: 0.8rem;">Arsitektur dan Desain</span>
+                        <div style="font-size: 0.8rem;">2h <i class="fas fa-pencil-alt"></i></div>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; padding: 10px 0; border-top: 1px solid #f0f0f0;">
+                        <span style="font-size: 0.8rem;">Analisis dan Pemodelan</span>
+                        <div style="font-size: 0.8rem;">7h <i class="fas fa-pencil-alt"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

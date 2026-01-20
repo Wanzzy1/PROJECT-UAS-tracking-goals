@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grada Tim - Add Goals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="logo">GRADA <span>TIM</span></div>
+        <a href="#" class="menu-item"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="#" class="menu-item"><i class="fas fa-briefcase"></i> Projects</a>
+        <a href="index.html" class="menu-item active"><i class="fas fa-bars"></i> My Goals</a>
+        <a href="#" class="menu-item"><i class="fas fa-calendar-alt"></i> Calendar</a>
+        <a href="#" class="menu-item"><i class="fas fa-clock"></i> Time Manage</a>
+        <a href="#" class="menu-item"><i class="fas fa-cog"></i> Settings</a>
+    </nav>
+
+    <main class="main-content">
+        <header>
+            <div class="header-title">
+                <h2>Goals Management</h2>
+                <p>Last Update: 20 February 2026</p>
+            </div>
+            <div class="user-profile">
+                <div class="user-info">
+                    <span class="user-name">Clara</span>
+                    <span class="user-role">Student</span>
+                </div>
+                <img src="https://ui-avatars.com/api/?name=Clara&background=random" alt="Profile" class="avatar">
+            </div>
+        </header>
+
+        <div style="margin-bottom: 20px;">
+            <a href="index.html" style="text-decoration: none; color: var(--text-secondary); display: flex; align-items: center; gap: 10px;">
+                <i class="fas fa-arrow-left"></i> My Goals
+            </a>
+        </div>
+
+        <div class="card" style="max-width: 800px;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                <h3><i class="far fa-clock"></i> New Goals</h3>
+                <span>08/02/2026</span>
+            </div>
+
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Goals Name</label>
+                        <select><option>TOP 10 IN CLASS</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label>Sub Goals</label>
+                        <select><option>----</option></select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Deadline</label>
+                        <input type="date" placeholder="00/00/0000">
+                    </div>
+                    <div class="form-group">
+                        <label>Estimated</label>
+                        <input type="text" placeholder="00/00/0000">
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button type="button" class="btn btn-light" style="justify-content: center; width: 100%;">
+                        <i class="fas fa-play"></i> Start Goals
+                    </button>
+                    <button type="submit" class="btn btn-primary" style="justify-content: center; width: 100%;">
+                        <i class="fas fa-check"></i> Save Goals
+                    </button>
+                </div>
+
+                <div class="form-group" style="margin-top: 30px;">
+                    <label>State</label>
+                    <div class="priority-selector">
+                        <div class="priority-option active">Not Started</div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Priority</label>
+                    <div class="priority-selector">
+                        <div class="priority-option active">Medium</div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
